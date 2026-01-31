@@ -1,0 +1,91 @@
+/* Reset */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Segoe UI", sans-serif;
+    background: url("Background Weather img.jpg")
+        no-repeat center/cover;
+    min-height: 100vh;
+    padding: 30px;
+    color: white;
+}
+
+.weather-app {
+    text-align: center;
+    max-width: 1100px;
+    margin: auto;
+    backdrop-filter: blur(5px);
+    padding: 20px;
+}
+
+.title {
+    font-size: 2rem;
+    margin-bottom: 20px;
+}
+
+/* Input Section */
+.input-section {
+    margin-bottom: 20px;
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+
+.input-section input {
+    padding: 10px 12px;
+    border-radius: 8px;
+    border: none;
+    width: 60%;
+    font-size: 1rem;
+}
+
+.input-section button {
+    padding: 10px 14px;
+    border: none;
+    background: #0b6efd;
+    color: white;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* Grid Layout */
+.weather-grid {
+    display: grid;
+    gap: 1rem;
+    grid-template-columns: 1fr;
+}
+
+/* Boxes */
+.weather-box {
+    background: rgba(0,0,0,0.35);
+    padding: 20px;
+    border-radius: 18px;
+    backdrop-filter: blur(6px);
+    box-shadow: 0 6px 18px rgba(0,0,0,0.3);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.icon img {
+    width: 80px;
+    margin-bottom: 10px;
+}
+
+/* Responsive Grid */
+@media (min-width: 640px) {
+    .weather-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (min-width: 992px) {
+    .weather-grid {
+        grid-template-columns: repeat(3, 1fr);
+    }
+}
